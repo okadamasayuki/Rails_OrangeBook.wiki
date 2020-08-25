@@ -17,13 +17,13 @@ Aug_25というブランチを作成する。勝手に、Aug_25に切り替わ�
 `(Aug_25)$ git push origin Aug_25`
 ここで origin masterってしないように！
 
-pull request
+* pull request
   - base:master ... compare:Aug_25
 
-Merge pull request
+* Merge pull request
   - これは Pull requests に存在する。
 
-Delete branch
+* Delete branch
 
 `(Aug_25)$ git checkout master`
 
